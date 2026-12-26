@@ -22,7 +22,7 @@
 Hi, I'm Mostafa, an AI Engineer & Data Scientist <img src="https://media.giphy.com/media/WUlplcMpOCEmTGBtBW/giphy.gif" alt="Cat coding" width="30"/> from Iran.
 
 
-- :brain: My work spans machine learning, deep learning, NLP, LLM applications, and time-series forecasting. I'm just as comfortable digging into data and statistics as building full pipelines around them.
+- :brain: My work spans machine learning, deep learning, NLP and LLM applications. I'm just as comfortable digging into data and statistics as building full pipelines around them.
 
 - :rocket: I've worked across research institutes, startups, and education, where I led projects independently, translated research ideas into robust systems, and delivered practical results.
 
